@@ -1,0 +1,15 @@
+# Environment variables and secrets
+.env
+*.key
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Output files
+*.log
+output/
